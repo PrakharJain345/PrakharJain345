@@ -1,10 +1,10 @@
 ![Prakhar Jain — Full-stack development and applied AI](assets/profile-header.svg)
 
-[![Portfolio](assets/portfolio.svg)](https://www.jainprakhar.dev/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/prakhar-jain18/) [![Email](assets/email.svg)](mailto:jainprakhar223@gmail.com)
+[![Portfolio](assets/portfolio.svg)](https://www.jainprakhar.dev/ "Portfolio") &nbsp; [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/prakhar-jain18/ "LinkedIn") &nbsp; [![Email](assets/email.svg)](mailto:jainprakhar223@gmail.com "Email Prakhar Jain")
 
-I build full-stack applications with JavaScript and Python. I’m especially interested in what happens when two people edit the same file or try to book the same seat at once.
+I’m a full-stack developer focused on real-time applications and applied AI. I build collaborative web tools with React and Node.js and use Python for machine learning projects such as invoice reconciliation.
 
-During my R&D internship at **Coral Telecom**, I worked on the LTE core in C. I implemented S10 support in Open5GS and debugged how the network handles devices moving between coverage areas.
+As an R&D intern at **Coral Telecom**, I implemented the S10 interface in Open5GS and debugged LTE mobility procedures in C.
 
 ## Selected projects
 
