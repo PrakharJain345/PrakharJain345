@@ -1,6 +1,6 @@
 ![Prakhar Jain — Full-stack development and applied AI](assets/profile-header.svg)
 
-[![Portfolio](assets/portfolio.svg)](https://www.jainprakhar.dev/ "Portfolio") &nbsp; [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/prakhar-jain18/ "LinkedIn") &nbsp; [![Email](assets/email.svg)](mailto:jainprakhar223@gmail.com "Email Prakhar Jain")
+<a href="https://www.jainprakhar.dev/"><img src="assets/portfolio.svg" width="20" height="20" align="center" alt="">&nbsp;Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/prakhar-jain18/"><img src="assets/linkedin.svg" width="20" height="20" align="center" alt="">&nbsp;LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:jainprakhar223@gmail.com"><img src="assets/email.svg" width="20" height="20" align="center" alt="">&nbsp;Email</a>
 
 I’m a full-stack developer focused on real-time applications and applied AI. I build collaborative web tools with React and Node.js and use Python for machine learning projects such as invoice reconciliation.
 
