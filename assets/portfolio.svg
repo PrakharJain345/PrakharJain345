@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24">
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="26" viewBox="0 0 104 26">
   <title>Portfolio</title>
-  <g stroke="#158eae" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></g>
+  <style>text{fill:#0969da}@media (prefers-color-scheme:dark){text{fill:#58a6ff}}</style>
+  <g transform="translate(1 3) scale(0.8333333333333334)"><g stroke="#158eae" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></g></g>
+  <text x="27" y="18.5" font-family="Arial, Helvetica, sans-serif" font-size="16">Portfolio</text>
+  <circle cx="97" cy="13" r="1.5" fill="#8694a7"/>
 </svg>
