@@ -1,8 +1,8 @@
 ![Prakhar Jain — Full-stack development and applied AI](assets/profile-header.svg)
 
-[Portfolio](https://www.jainprakhar.dev/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/prakhar-jain18/) &nbsp; · &nbsp; [Email](mailto:jainprakhar223@gmail.com)
+[![Portfolio](assets/portfolio.svg)](https://www.jainprakhar.dev/) [![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/prakhar-jain18/) [![Email](assets/email.svg)](mailto:jainprakhar223@gmail.com)
 
-I'm a final-year Computer Science student at **ABES Engineering College**, graduating in 2027. I like building software that keeps people in sync, whether they're editing the same file or trying to book the same seat.
+I build full-stack applications with JavaScript and Python. I’m especially interested in what happens when two people edit the same file or try to book the same seat at once.
 
 During my R&D internship at **Coral Telecom**, I worked on the LTE core in C. I implemented S10 support in Open5GS and debugged how the network handles devices moving between coverage areas.
 
@@ -15,10 +15,13 @@ During my R&D internship at **Coral Telecom**, I worked on the LTE core in C. I 
 | **[InvoiceLens](https://github.com/PrakharJain345/InvoiceLens)** | A reconciliation tool that uses machine learning to match differently worded invoice items, then calculates discrepancies in whole paise to avoid rounding errors. |
 | **[SeatSnap](https://github.com/PrakharJain345/Seat-Snap)** | A ticket booking app that uses Redis to hold selected seats for five minutes while the buyer checks out. |
 
-## Tools I work with
+## Tech stack
 
-**Languages** &nbsp; JavaScript, C++, C, Python, SQL  
-**Web** &nbsp; React, Next.js, Node.js, Express, Socket.IO  
-**Data and infrastructure** &nbsp; PostgreSQL, MongoDB, Redis, Docker, Kubernetes, Linux
+<p>
+  <img src="assets/languages.svg" width="49%" alt="Languages — JavaScript, Python, C++, C">
+  <img src="assets/web.svg" width="49%" alt="Web — React, Next.js, Node.js, Express"><br>
+  <img src="assets/data.svg" width="49%" alt="Data &amp; real-time — PostgreSQL, MongoDB, Redis, Socket.IO">
+  <img src="assets/infrastructure.svg" width="49%" alt="Infrastructure &amp; tools — Docker, Kubernetes, Linux, Git">
+</p>
 
 I've solved **500+ data structures and algorithms problems**. I'm currently looking for software engineering internships and graduate roles, particularly in backend and full-stack development.
